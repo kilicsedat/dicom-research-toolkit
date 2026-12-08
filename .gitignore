@@ -1,0 +1,34 @@
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+.idea/
+.vscode/
+.DS_Store
+
+# PRIVACY: never commit medical data, secrets or generated reports
+*.dcm
+*.DCM
+*.dicom
+*.nii
+*.nii.gz
+anonymization_secret.txt
+*secret*.txt
+keymap*.csv
+anonymization_reports/
+anon_copy/
+anon_reports/
+profile_out/
+png_out/
+raw_out/
+output/
+sample_data/
+data/
+*.db
+.dicomtk/

@@ -1,0 +1,18 @@
+services:
+  test:
+    build: .
+    command: python -m pytest -q tests
+
+  shell:
+    build: .
+    command: bash
+    stdin_open: true
+    tty: true
+    # No network needed to process data: keep the container offline at runtime.
+    network_mode: none
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
+      # Your DICOM data, mounted READ-ONLY so originals can never be modified.
+      - ${DICOM_INPUT_DIR:-./sample_data}:/data/input:ro
+      - ${DICOM_OUTPUT_DIR:-./output}:/data/output

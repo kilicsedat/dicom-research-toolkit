@@ -1,0 +1,14 @@
+# Runtime dependencies. Lower bounds only: pin exact versions (pip freeze) after
+# the first successful build and test run on your machine.
+pydicom>=3.0
+numpy>=1.26
+pandas>=2.2
+Pillow>=10.3
+opencv-python-headless>=4.9
+SimpleITK>=2.3
+python-gdcm>=3.0
+highdicom>=0.22
+openpyxl>=3.1
+matplotlib>=3.8
+reportlab>=4.1
+PySide6>=6.6
