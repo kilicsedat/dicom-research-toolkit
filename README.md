@@ -83,4 +83,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). **Never u
 
 ## License
 
-Not yet chosen. Until a license file is added, all rights are reserved by the author. (Choose one deliberately: see docs/GITHUB_SETUP.md.)
+MIT. The software is provided "as is", without warranty. It is not a certified or validated de-identification or clinical product; you are responsible for verifying its output before relying on it.
