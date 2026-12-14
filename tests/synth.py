@@ -9,7 +9,6 @@ from pydicom.sequence import Sequence
 from pydicom.dataset import Dataset
 from pydicom.uid import CTImageStorage, ExplicitVRLittleEndian, generate_uid
 
-
 def make_dicom(
     path: Path,
     *,
